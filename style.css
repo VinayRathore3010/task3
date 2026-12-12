@@ -1,0 +1,22 @@
+body{
+    background-color: lightcoral;
+}
+.head{
+    color: darkblue;
+}
+#bglime{
+    background-color: lime;
+}
+#bglime span{
+    color: red;
+}
+p{
+    color: white;
+}
+#para{
+    color: green;
+}
+p span{
+    color: black;
+    font-size: 25px;
+}
